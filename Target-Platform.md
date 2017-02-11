@@ -1,2 +1,2 @@
-The target platform for our project will be a 16:9 laptop 
+The target platform for our project will be a 16:9 laptop. 
 The grids for both the user and the computer will be displayed side by side. And the commands to fire and place ships will be located above the grids
